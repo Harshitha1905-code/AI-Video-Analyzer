@@ -26,22 +26,6 @@ The application provides a simple and user-friendly interface built using Stream
 - OpenAI Whisper
 - NumPy
 
-## ⚙️ Project Structure
-
-Video-Analyzer/
-│
-├── app/
-│   ├── __init__.py
-│   ├── frames.py
-│   ├── vision.py
-│   ├── transcribe.py
-│   ├── describe.py
-│   └── pipeline.py
-│
-├── web_app.py
-├── .gitignore
-└── README.md
-
 ## 💻 Installation and Setup
 
 **1. Clone the repository**
@@ -87,4 +71,4 @@ The main objective of this project is to simplify video understanding by combini
 ## 👩‍💻 Developed By
 
 **D. Sri Harshitha**
-**AI and Software Engineering Enthusiast**
+**(AI and Software Engineering Enthusiast)**
